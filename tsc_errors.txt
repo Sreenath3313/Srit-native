@@ -1,0 +1,18 @@
+﻿src/components/EventCard.tsx(5,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/components/EventCard.tsx(63,44): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(specifics: ({ ios?: number | undefined; android?: number | undefined; windows?: number | undefined; macos?: number | undefined; web?: number | undefined; native?: number | undefined; } & { ...; }) | { ...; }): number', gave the following error.
+    Type 'string' is not assignable to type 'number'.
+  Overload 2 of 2, '(specifics: { ios?: number | undefined; android?: number | undefined; windows?: number | undefined; macos?: number | undefined; web?: number | undefined; native?: number | undefined; }): number | undefined', gave the following error.
+    Object literal may only specify known properties, and 'default' does not exist in type '{ ios?: number | undefined; android?: number | undefined; windows?: number | undefined; macos?: number | undefined; web?: number | undefined; native?: number | undefined; }'.
+src/components/EventCard.tsx(64,48): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(specifics: ({ ios?: "100%" | undefined; android?: "100%" | undefined; windows?: "100%" | undefined; macos?: "100%" | undefined; web?: "100%" | undefined; native?: "100%" | undefined; } & { ...; }) | { ...; }): "100%"', gave the following error.
+    Type 'number' is not assignable to type '"100%"'.
+  Overload 2 of 2, '(specifics: { ios?: "100%" | undefined; android?: "100%" | undefined; windows?: "100%" | undefined; macos?: "100%" | undefined; web?: "100%" | undefined; native?: "100%" | undefined; }): "100%" | undefined', gave the following error.
+    Object literal may only specify known properties, and 'default' does not exist in type '{ ios?: "100%" | undefined; android?: "100%" | undefined; windows?: "100%" | undefined; macos?: "100%" | undefined; web?: "100%" | undefined; native?: "100%" | undefined; }'.
+src/components/StatCard.tsx(4,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/navigation/AppNavigator.tsx(5,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/PlacementsScreen.tsx(132,47): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(specifics: ({ ios?: number | undefined; android?: number | undefined; windows?: number | undefined; macos?: number | undefined; web?: number | undefined; native?: number | undefined; } & { ...; }) | { ...; }): number', gave the following error.
+    Type 'string' is not assignable to type 'number'.
+  Overload 2 of 2, '(specifics: { ios?: number | undefined; android?: number | undefined; windows?: number | undefined; macos?: number | undefined; web?: number | undefined; native?: number | undefined; }): number | undefined', gave the following error.
+    Object literal may only specify known properties, and 'default' does not exist in type '{ ios?: number | undefined; android?: number | undefined; windows?: number | undefined; macos?: number | undefined; web?: number | undefined; native?: number | undefined; }'.
